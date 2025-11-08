@@ -1,0 +1,30 @@
+{
+  "name": "secure-ecommerce-backend",
+  "version": "1.0.0",
+  "description": "OWASP Compliant Ecommerce Backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest --verbose",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^8.5.1",
+    "helmet": "^6.0.1",
+    "express-rate-limit": "^6.7.0",
+    "express-validator": "^6.14.2",
+    "cors": "^2.8.5",
+    "cookie-parser": "^1.4.6",
+    "csurf": "^1.11.0",
+    "sequelize": "^6.28.0",
+    "supertest": "^6.3.3"
+  },
+  "devDependencies": {
+    "jest": "^29.0.3",
+    "nodemon": "^2.0.20"
+  }
+}
